@@ -1,0 +1,31 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family:Verdana, Tahoma;
+  padding-top: 50px;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;  
+  
+  padding: 12px 30px;
+  background-color: purple;
+  color: white;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+.navbar .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
